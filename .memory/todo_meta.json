@@ -12,7 +12,7 @@
         "id": "2",
         "content": "Get required API credentials from user",
         "details": "Request Google Gemini API key, Netlify Personal Access Token, and any other required credentials for the integrations.",
-        "status": "pending",
+        "status": "in_progress",
         "priority": "high"
       },
       "3": {
