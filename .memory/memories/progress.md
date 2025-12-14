@@ -1,10 +1,14 @@
-# AI Website Generator - COMPLETED (v2)
+# AI Website Generator - Production Ready
 
-## Deployed: https://gaypx8dc1koy.space.minimax.io
+## Deployed: https://lwjiqbfjug64.space.minimax.io
 
-## Implemented Real Integrations:
-- Real Google Gemini API integration (with fallback)
-- Real Netlify API integration (with fallback)
-- Real ZIP file creation using archiver
-- Real Netlify Identity (auto-detects hosting)
-- API status indicators in UI
+## Implemented:
+- Supabase edge function ready (supabase/functions/deploy/index.ts)
+- Frontend supports both Express.js and Supabase backends
+- Multi-page generation (1-10 pages)
+- Real Gemini/Netlify API integration (with fallbacks)
+
+## Awaiting:
+- Supabase credentials for database persistence
+- GEMINI_API_KEY for real AI generation
+- NETLIFY_ACCESS_TOKEN for real deployment

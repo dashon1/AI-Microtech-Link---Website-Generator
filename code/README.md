@@ -1,55 +1,65 @@
-# AI Website Generator
+# AI Website Generator - Multi-Page Support
 
-A full-stack application that allows users to generate and deploy AI-powered websites through a streamlined workflow.
+A full-stack application that generates and deploys multi-page AI-powered websites through a streamlined workflow.
 
 ## Features
 
-- **Real Google Gemini AI Integration**: Generate HTML content using Gemini 1.5 Flash (with fallback for demo mode)
-- **Real Netlify API Integration**: Create sites and deploy via Netlify API (with mock fallback)
-- **Real ZIP File Processing**: Uses `archiver` library to create deployment packages
-- **Netlify Identity Authentication**: Auto-detects Netlify hosting for real auth
-- **Real-time Status Updates**: Poll deployment progress live
-- **Deployment History**: JSON-based tracking system
+- **Multi-Page Generation**: Create 1, 3, 5, 7, or custom number of pages (up to 10)
+- **Coherent Content**: All pages share consistent navigation, styling, and theme
+- **Google Gemini AI Integration**: Real API with fallback demo mode
+- **Netlify API Integration**: Real deployment with mock fallback
+- **Real ZIP Processing**: Uses archiver for multi-file packages
+- **Netlify Identity**: Auto-detects hosting for real authentication
+- **Real-time Updates**: Live deployment status polling
+- **Deployment History**: JSON-based tracking with page count
 
 ## Architecture
 
 ```
-User Form Submission
-        |
-        v
-  Express.js API
-        |
-        v
-Google Gemini AI --> Generate HTML Content
-        |
-        v
-    Archiver --> Create ZIP (index.html)
-        |
-        v
-  Netlify API --> Create Site & Deploy
-        |
-        v
-JSON Database --> Track Deployments
+User Form (Site Name + Page Count + Prompt)
+                    |
+                    v
+            Express.js API
+                    |
+                    v
+    Google Gemini AI --> Generate Multi-Page HTML
+                    |
+                    v
+        Archiver --> Create ZIP (multiple .html files)
+                    |
+                    v
+        Netlify API --> Create Site & Deploy
+                    |
+                    v
+    JSON Database --> Track Deployments with Page Info
 ```
+
+## Page Configurations
+
+| Count | Pages Generated |
+|-------|-----------------|
+| 1 | Home |
+| 3 | Home, About, Contact |
+| 5 | Home, About, Services, Portfolio, Contact |
+| 7 | Home, About, Services, Portfolio, Team, Blog, Contact |
+| Custom | Home + additional pages from: About, Services, Portfolio, Team, Blog, Testimonials, FAQ, Pricing, Features |
 
 ## Project Structure
 
 ```
 .
-├── client/                 # React frontend (Vite + TailwindCSS)
-│   ├── public/
-│   │   └── favicon.svg
+├── client/                 # React frontend
 │   ├── src/
-│   │   ├── App.tsx        # Main application with auth & forms
-│   │   ├── index.css      # Tailwind styles
-│   │   └── main.tsx       # Entry point
+│   │   ├── App.tsx        # Multi-page form & deployment UI
+│   │   ├── index.css
+│   │   └── main.tsx
 │   └── ...
 ├── server/                 # Express.js backend
 │   ├── data/
 │   │   └── deployments.json
 │   ├── src/
-│   │   └── index.ts       # API endpoints & integrations
-│   └── .env               # API keys configuration
+│   │   └── index.ts       # Multi-page generation & API
+│   └── .env
 └── README.md
 ```
 
@@ -58,11 +68,8 @@ JSON Database --> Track Deployments
 ### 1. Install Dependencies
 
 ```bash
-# Backend
 cd server && pnpm install
-
-# Frontend  
-cd client && pnpm install
+cd ../client && pnpm install
 ```
 
 ### 2. Configure API Keys (Optional)
@@ -71,120 +78,97 @@ Edit `server/.env`:
 
 ```env
 PORT=5000
-
-# Google Gemini API Key (leave empty for demo mode)
-# Get from: https://makersuite.google.com/app/apikey
 GEMINI_API_KEY=your_key_here
-
-# Netlify Personal Access Token (leave empty for demo mode)
-# Get from: https://app.netlify.com/user/applications#personal-access-tokens
 NETLIFY_ACCESS_TOKEN=your_token_here
 ```
 
-### 3. Run the Application
+### 3. Run
 
 ```bash
-# Terminal 1 - Backend
-cd server
-pnpm build && node dist/index.js
+# Backend
+cd server && pnpm build && node dist/index.js
 
-# Terminal 2 - Frontend
-cd client
-pnpm dev
+# Frontend (new terminal)
+cd client && pnpm dev
 ```
-
-- Backend: http://localhost:5000
-- Frontend: http://localhost:5173
 
 ## API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| GET | `/api/health` | Health check + API status |
-| GET | `/api/deployments` | List all deployments |
-| GET | `/api/deployments/:id` | Get deployment by ID |
-| POST | `/api/deploy` | Create new deployment |
-| GET | `/api/deploy/:id/status` | Poll deployment status |
+| POST | `/api/deploy` | Create deployment (accepts pageCount: 1-10) |
+| GET | `/api/deploy/:id/status` | Poll status (includes pages array) |
+| GET | `/api/deployments` | List all with page counts |
+| GET | `/api/deployments/:id` | Get single deployment |
 | DELETE | `/api/deployments/:id` | Delete deployment |
+| GET | `/api/health` | Health check + API status |
 
-### Health Check Response
+### Deploy Request
 
 ```json
 {
-  "status": "ok",
-  "timestamp": "2024-01-01T00:00:00.000Z",
-  "integrations": {
-    "gemini": true,  // false if no API key
-    "netlify": true  // false if no token
-  }
+  "siteName": "my-startup",
+  "prompt": "A modern SaaS company website with blue theme",
+  "pageCount": 5,
+  "userId": "user-123",
+  "userEmail": "user@example.com"
 }
 ```
 
-## Workflow Details
+### Deploy Response
 
-### 1. Form Submission
-User enters site name and AI prompt via frontend form.
-
-### 2. AI Processing (Google Gemini)
-```typescript
-// Real Gemini API call
-const response = await fetch(
-  `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`,
-  {
-    method: 'POST',
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: { temperature: 0.7, maxOutputTokens: 8192 }
-    })
-  }
-);
+```json
+{
+  "deploymentId": "uuid",
+  "status": "pending",
+  "pageCount": 5
+}
 ```
 
-### 3. ZIP Creation (Archiver)
-```typescript
-// Real ZIP file creation
-const archive = archiver('zip', { zlib: { level: 9 } });
-archive.append(htmlContent, { name: 'index.html' });
-archive.finalize();
+### Status Response
+
+```json
+{
+  "id": "uuid",
+  "status": "completed",
+  "siteUrl": "https://my-startup-abc12345.netlify.app",
+  "pageCount": 5,
+  "pages": ["Home", "About", "Services", "Portfolio", "Contact"],
+  "completedAt": "2024-01-01T00:00:00.000Z"
+}
 ```
 
-### 4. Site Creation & Deployment (Netlify API)
-```typescript
-// Create site
-await fetch('https://api.netlify.com/api/v1/sites', {
-  method: 'POST',
-  headers: { 'Authorization': `Bearer ${token}` }
-});
+## Multi-Page Content Generation
 
-// Deploy ZIP
-await fetch(`https://api.netlify.com/api/v1/sites/${siteId}/deploys`, {
-  method: 'POST',
-  headers: { 'Content-Type': 'application/zip' },
-  body: zipBuffer
-});
+Each page is generated with:
+- Consistent navigation linking all pages
+- Shared color scheme and typography
+- Page-specific content matching its purpose
+- Responsive design with modern styling
+
+### Example Generated Structure
+
 ```
-
-### 5. Database Record
-Deployment details saved to `server/data/deployments.json`.
-
-## Authentication
-
-### Demo Mode (Default)
-When not hosted on Netlify, the app uses a mock user for demonstration.
-
-### Production Mode (Netlify Hosting)
-When deployed to Netlify:
-1. Enable Identity in Netlify dashboard
-2. App auto-detects Netlify hosting
-3. Real Netlify Identity widget activates
+site.zip/
+├── index.html      # Home page with hero
+├── about.html      # Company story
+├── services.html   # Service offerings
+├── portfolio.html  # Work showcase
+└── contact.html    # Contact form
+```
 
 ## Environment Modes
 
 | Mode | Gemini | Netlify | Auth |
 |------|--------|---------|------|
-| Full Production | Real API | Real API | Netlify Identity |
-| Demo (No Keys) | Fallback HTML | Mock URLs | Mock User |
-| Partial | Either real or mock based on available keys |
+| Production | Real API | Real API | Netlify Identity |
+| Demo | Fallback HTML | Mock URLs | Mock User |
+
+Demo mode generates professional multi-page sites with:
+- Navigation bar with all page links
+- Hero sections and content cards
+- Contact forms and team grids
+- Consistent footer across pages
 
 ## Tech Stack
 
@@ -198,19 +182,17 @@ When deployed to Netlify:
 ## Production Deployment
 
 ### Backend
-Deploy to any Node.js hosting (Render, Railway, Heroku, etc.):
 ```bash
 cd server
 pnpm build
 node dist/index.js
 ```
 
-### Frontend  
-Deploy to Netlify for full Identity support:
+### Frontend
 ```bash
 cd client
 pnpm build
-# Deploy dist/ folder to Netlify
+# Deploy dist/ to hosting
 ```
 
 ## License
