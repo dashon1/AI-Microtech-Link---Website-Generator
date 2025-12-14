@@ -12,14 +12,14 @@
         "id": "2",
         "content": "Get required API credentials from user",
         "details": "Request Google Gemini API key, Netlify Personal Access Token, and any other required credentials for the integrations.",
-        "status": "in_progress",
+        "status": "completed",
         "priority": "high"
       },
       "3": {
         "id": "3",
         "content": "Build full-stack application with all integrations",
         "details": "Create the complete application with: 1) React frontend with Netlify Identity auth, form UI, and deployment status display 2) Express.js backend with all workflow endpoints 3) Google Gemini AI integration for content generation 4) Netlify API integration for site creation and deployment 5) File processing (HTML to ZIP conversion) 6) Data persistence in JSON format 7) Environment configuration and setup instructions",
-        "status": "pending",
+        "status": "in_progress",
         "priority": "high"
       }
     }
