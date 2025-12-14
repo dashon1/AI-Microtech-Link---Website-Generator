@@ -1,0 +1,323 @@
+{
+  "_source_id": 44,
+  "sources": {
+    "AI-Powered Website Creation & No-Code/Low-Code Market Trends": {
+      "https://market.us/report/ai-powered-website-builder-market/": {
+        "id": 1,
+        "publisher": "Market.us",
+        "url": "https://market.us/report/ai-powered-website-builder-market/",
+        "title": "AI-Powered Website Builder Market Size Report",
+        "info": "Global market projected to reach $31.5B by 2033 from $3.17B in 2023, 25.80% CAGR. North America leads with 40.5% market share. SMEs represent 63% of users."
+      },
+      "https://www.thebusinessresearchcompany.com/report/no-code-development-platforms-global-market-report": {
+        "id": 2,
+        "publisher": "The Business Research Company",
+        "url": "https://www.thebusinessresearchcompany.com/report/no-code-development-platforms-global-market-report",
+        "title": "No-Code Development Platforms Global Market Report",
+        "info": "Market grew from $28.11B in 2024 to $35.61B in 2025 (26.7% CAGR). Projected to reach $86.55B by 2029. North America leads, Asia-Pacific fastest growing."
+      },
+      "https://techcrunch.com/2025/08/28/no-code-website-builder-framer-reaches-2b-valuation/": {
+        "id": 3,
+        "publisher": "TechCrunch",
+        "url": "https://techcrunch.com/2025/08/28/no-code-website-builder-framer-reaches-2b-valuation/",
+        "title": "Framer Reaches $2B Valuation",
+        "info": "Framer achieved $2B valuation with $100M Series D funding. Revenue grew to $50M ARR, targeting $100M next year. Over half million monthly active users."
+      },
+      "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai": {
+        "id": 4,
+        "publisher": "McKinsey & Company",
+        "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+        "title": "The State of AI: Global Survey 2025",
+        "info": "88% of organizations use AI, but only 33% scaling enterprise-wide. 62% experimenting with AI agents, 23% scaling. Only 39% report enterprise-level EBIT impact."
+      },
+      "https://www.appbuilder.dev/blog/vendor-lock-in": {
+        "id": 5,
+        "publisher": "AppBuilder.dev",
+        "url": "https://www.appbuilder.dev/blog/vendor-lock-in",
+        "title": "Vendor Lock-In Risks in Low-Code Development",
+        "info": "37% of organizations concerned about vendor lock-in. Major risks include stagnated innovation, inability to adapt to market changes, and compromised security & compliance."
+      },
+      "https://www.index.dev/blog/no-code-low-code-statistics": {
+        "id": 6,
+        "publisher": "Index.dev",
+        "url": "https://www.index.dev/blog/no-code-low-code-statistics",
+        "title": "50+ No-Code and Low-Code Statistics for 2025",
+        "info": "Global low-code market projected to grow from $10B in 2019 to $187B by 2030 (31% CAGR). 80% of US businesses using low-code. 41% have active citizen development programs."
+      },
+      "https://mycodelesswebsite.com/ai-website-builders-statistics/": {
+        "id": 7,
+        "publisher": "My Codeless Website",
+        "url": "https://mycodelesswebsite.com/ai-website-builders-statistics/",
+        "title": "AI Website Builders Statistics 2025",
+        "info": "63% of AI website builder users are SMEs. 67.39% of business owners prefer AI builders over traditional development. US market projected $5.09B by 2033 (32.9% CAGR)."
+      },
+      "https://www.fortunebusinessinsights.com/no-code-ai-platform-market-110382": {
+        "id": 8,
+        "publisher": "Fortune Business Insights",
+        "url": "https://www.fortunebusinessinsights.com/no-code-ai-platform-market-110382",
+        "title": "No-Code AI Platform Market Analysis",
+        "info": "Global market valued at $5B in 2024, projected to reach $26.35B by 2032 (26.9% CAGR). North America dominated with largest revenue share in 2024."
+      }
+    },
+    "AI Website Generation Business Models Analysis": {
+      "https://www.forbes.com/advisor/business/software/best-website-builders/": {
+        "id": 9,
+        "publisher": "Forbes Advisor",
+        "url": "https://www.forbes.com/advisor/business/software/best-website-builders/",
+        "title": "10 Best Website Builders Of 2025",
+        "info": "Comprehensive pricing analysis of major website builders including Wix ($17/month), Squarespace ($16-$99/month), Shopify ($29-$2,300/month), with detailed business models and monetization strategies"
+      },
+      "https://market.us/report/ai-powered-website-builder-market/": {
+        "id": 10,
+        "publisher": "Market.us",
+        "url": "https://market.us/report/ai-powered-website-builder-market/",
+        "title": "AI-Powered Website Builder Market Size and Growth Analysis",
+        "info": "Market valued at $3.17B in 2023, projected to reach $31.5B by 2033 with 25.8% CAGR. North America leads with 40.5% market share. SMEs represent 63% of market demand."
+      },
+      "https://taptwicedigital.com/stats/webflow": {
+        "id": 11,
+        "publisher": "TapTwiceDigital",
+        "url": "https://taptwicedigital.com/stats/webflow",
+        "title": "9 Webflow Statistics (2025): Revenue, Valuation, Market Share",
+        "info": "Webflow generated $213M revenue in 2024 (66% growth), valued at $4B. Subscription-based pricing model with tiered plans from free to enterprise. Over 500K monthly users."
+      },
+      "https://www.macu.studio/blogs/webflow-pricing-2024-the-ultimate-guide-to-pricing-plans-features": {
+        "id": 12,
+        "publisher": "Macu Studio",
+        "url": "https://www.macu.studio/blogs/webflow-pricing-2024-the-ultimate-guide-to-pricing-plans-features",
+        "title": "Webflow Pricing 2024: The Ultimate Guide To Pricing Plans Features",
+        "info": "Detailed breakdown of Webflow's pricing structure: Site plans ($14-39/month), Ecommerce plans ($29-212/month), Team workspaces ($19-49/month), with comprehensive feature analysis"
+      },
+      "https://www.framer.com/pricing": {
+        "id": 13,
+        "publisher": "Framer",
+        "url": "https://www.framer.com/pricing",
+        "title": "Framer Pricing Plans and Features",
+        "info": "Tiered subscription model: Free, Basic ($10/month), Pro ($30/month), Scale ($100/month + usage), Enterprise (custom). Seat-based pricing with additional editor costs."
+      },
+      "https://miracuves.com/blog/business-model-of-wix/": {
+        "id": 14,
+        "publisher": "Miracuves",
+        "url": "https://miracuves.com/blog/business-model-of-wix/",
+        "title": "Business Model of Wix : Revenue Streams and Strategy",
+        "info": "Freemium business model with multiple revenue streams: Premium subscriptions, domain sales, App Market commissions, e-commerce transaction fees, professional services."
+      },
+      "https://churnfree.com/blog/average-customer-acquisition-cost-saas/": {
+        "id": 15,
+        "publisher": "ChurnFree",
+        "url": "https://churnfree.com/blog/average-customer-acquisition-cost-saas/",
+        "title": "Average Benchmarks and Customer Acquisition Cost for SaaS in 2024",
+        "info": "Average SaaS CAC is $702. Industry benchmarks: Adtech (7:1 LTV:CAC ratio), Business Services (3:1), Cybersecurity (5:1), Fintech (5:1). Ideal LTV:CAC ratio is 3:1."
+      },
+      "https://userpilot.com/blog/ai-saas-monetization/": {
+        "id": 16,
+        "publisher": "UserPilot",
+        "url": "https://userpilot.com/blog/ai-saas-monetization/",
+        "title": "Monetizing in the AI Era: New Pricing Models for SaaS",
+        "info": "AI monetization strategies: Usage-based pricing, agent-based pricing, workflow-based pricing, outcome-based pricing. 92% of B2B SaaS leaders plan AI feature rollouts within 18 months."
+      },
+      "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/": {
+        "id": 17,
+        "publisher": "Menlo Ventures",
+        "url": "https://menlovc.com/perspective/2025-the-state-of-generative-ai-in-the-enterprise/",
+        "title": "2025: The State of Generative AI in the Enterprise",
+        "info": "Generative AI market valued at $37B in 2025. AI applications segment captures $19B (>50% of GenAI spending). 47% conversion rate for AI deals vs 25% for traditional SaaS."
+      },
+      "https://www.data-mania.com/blog/ltv-vs-cac-key-metrics-for-roi/": {
+        "id": 18,
+        "publisher": "Data-Mania LLC",
+        "url": "https://www.data-mania.com/blog/ltv-vs-cac-key-metrics-for-roi/",
+        "title": "LTV vs. CAC: Key Metrics for ROI",
+        "info": "Ideal LTV:CAC ratio is 3:1 for sustainable growth. SaaS LTV formula: Average MRR per account × (1 ÷ Monthly Churn Rate) × Gross Margin. Companies should target 12-month CAC payback periods."
+      }
+    },
+    "Target User Personas for AI Website Generators": {
+      "https://market.us/report/ai-powered-website-builder-market/": {
+        "id": 19,
+        "publisher": "Market.us",
+        "url": "https://market.us/report/ai-powered-website-builder-market/",
+        "title": "AI-Powered Website Builder Market Size | CAGR of 25%",
+        "info": "Global AI-powered website builder market valued at $3.17B in 2023, projected to reach $31.5B by 2033 (25.80% CAGR). 67.39% of business owners prefer AI builders, 98% of small businesses use AI-enabled tools."
+      },
+      "https://www.liquidweb.com/blog/business-website-challenges/": {
+        "id": 20,
+        "publisher": "Liquid Web",
+        "url": "https://www.liquidweb.com/blog/business-website-challenges/",
+        "title": "Website challenges every small business struggles with",
+        "info": "9 common website challenges: mobile optimization issues (62.4% of traffic is mobile), downtime problems, slow load times, poor design, cyberattacks, lack of IT support, high traffic problems, cheap hosting issues, and technical failures."
+      },
+      "https://www.teamwork.com/blog/web-design-workflow/": {
+        "id": 21,
+        "publisher": "Teamwork",
+        "url": "https://www.teamwork.com/blog/web-design-workflow/",
+        "title": "The Ultimate Guide to Creating a Web Design Workflow",
+        "info": "9-step web design process: expectation management, objective definition, site structure planning, CMS selection, mockup creation, content creation, client review, testing, and launch with continuous improvement."
+      },
+      "https://www.naveck.com/blog/small-business-web-design-research/": {
+        "id": 22,
+        "publisher": "Naveck",
+        "url": "https://www.naveck.com/blog/small-business-web-design-research/",
+        "title": "Small Business Web Design Research Report 2025",
+        "info": "73% of US small businesses have websites, 27% still lack websites. 43% plan to improve website performance, 88.5% of designers prefer flat design. Mobile commerce dominates with 75% of sales from mobile devices."
+      },
+      "https://www.uschamber.com/assets/documents/Impact-of-Technology-on-Small-Business-Report-2024.pdf": {
+        "id": 23,
+        "publisher": "U.S. Chamber of Commerce",
+        "url": "https://www.uschamber.com/assets/documents/Impact-of-Technology-on-Small-Business-Report-2024.pdf",
+        "title": "The Impact of Technology on U.S. Small Business - 2024 Report",
+        "info": "99% of small businesses use technology platforms, 40% use generative AI (nearly doubled from 2023), 98% use AI-enabled tools. 86% face challenges with AI regulations, 91% of AI users say it will help future growth."
+      },
+      "https://newideamachine.com/10-founder-pain-points-and-how-to-solve-them/": {
+        "id": 24,
+        "publisher": "New Idea Machine",
+        "url": "https://newideamachine.com/10-founder-pain-points-and-how-to-solve-them/",
+        "title": "The 10 Most Searched Founder Pain Points: And How to Solve Them",
+        "info": "10 key founder pain points: learning curve, team/talent acquisition, communication challenges, market validation needs, cost/budget constraints, tools selection, process management, success story inspiration, and technical knowledge requirements."
+      },
+      "https://www.forbes.com/sites/barnabylashbrooke/2023/11/28/new-survey-reveals-productivity-blind-spot-for-entrepreneurs/": {
+        "id": 25,
+        "publisher": "Forbes",
+        "url": "https://www.forbes.com/sites/barnabylashbrooke/2023/11/28/new-survey-reveals-productivity-blind-spot-for-entrepreneurs/",
+        "title": "New Survey Reveals Productivity Blind Spot For Entrepreneurs",
+        "info": "Survey of 251 US entrepreneurs shows 36% of work week spent on administrative tasks. Expert delegators achieved 143% mean revenue growth vs 80% for non-delegators."
+      },
+      "https://nilead.com/article/scorecard-for-selecting-a-website-builder": {
+        "id": 26,
+        "publisher": "Nilead",
+        "url": "https://nilead.com/article/scorecard-for-selecting-a-website-builder",
+        "title": "Simplify Web Design: Scorecard for Selecting a Website Builder",
+        "info": "Comprehensive evaluation framework for website builder selection: initial decision factors (time, budget, knowledge, scalability), cost/feature analysis, UX considerations, design options, performance/SEO, and integrations."
+      },
+      "https://betterproposals.io/blog/best-tools-for-freelancers/": {
+        "id": 27,
+        "publisher": "Better Proposals",
+        "url": "https://betterproposals.io/blog/best-tools-for-freelancers/",
+        "title": "35 Best Tools for Freelancers: 2025 Must-Haves for Scaling Your Business",
+        "info": "Extensive list of 35 freelancer tools including website building/sales tools (Payhip, Prepostseo), time management, client management, and productivity tools. Payhip offers free plan with 5% transaction fee."
+      }
+    },
+    "AI Website Generator Competitive Analysis": {
+      "https://zapier.com/blog/best-ai-website-builder/": {
+        "id": 28,
+        "publisher": "Zapier",
+        "url": "https://zapier.com/blog/best-ai-website-builder/",
+        "title": "The 4 Best AI Website Builders in 2025",
+        "info": "Comprehensive comparison of top 4 AI builders including Wix, Jimdo, Framer, and Chariot with features, pricing, and use cases"
+      },
+      "https://www.f22labs.com/blogs/10-best-ai-website-builders-in-2025/": {
+        "id": 29,
+        "publisher": "F22 Labs",
+        "url": "https://www.f22labs.com/blogs/10-best-ai-website-builders-in-2025/",
+        "title": "10 Best AI Website Builders in 2025",
+        "info": "Detailed analysis of top 10 AI builders including features, pros/cons, pricing, and target audiences"
+      },
+      "https://medium.com/what-is-the-best-ai/best-ai-website-builders-2025-i-tested-20-tools-to-find-the-top-performers-5794c9879d32": {
+        "id": 30,
+        "publisher": "Medium",
+        "url": "https://medium.com/what-is-the-best-ai/best-ai-website-builders-2025-i-tested-20-tools-to-find-the-top-performers-5794c9879d32",
+        "title": "Best AI Website Builders 2025: I Tested 20+ Tools",
+        "info": "Hands-on testing results of 20+ AI builders with performance metrics, speed tests, and specific recommendations"
+      },
+      "https://www.trustpilot.com/review/www.squarespace.com": {
+        "id": 31,
+        "publisher": "Trustpilot",
+        "url": "https://www.trustpilot.com/review/www.squarespace.com",
+        "title": "Squarespace Customer Reviews",
+        "info": "Customer feedback analysis showing 2.2/5 rating with 74% 1-star reviews, major complaints about customer service and billing"
+      },
+      "https://www.capterra.com/p/218357/Hostinger/reviews/": {
+        "id": 32,
+        "publisher": "Capterra",
+        "url": "https://www.capterra.com/p/218357/Hostinger/reviews/",
+        "title": "Hostinger Reviews 2025",
+        "info": "Hostinger has 4.5/5 rating from 318 reviews, praised for affordability and ease of use but criticized for hidden costs and support issues"
+      },
+      "https://www.trustpilot.com/review/durable.co": {
+        "id": 33,
+        "publisher": "Trustpilot",
+        "url": "https://www.trustpilot.com/review/durable.co",
+        "title": "Durable Customer Reviews",
+        "info": "Excellent 4.8/5 rating with 89% 5-star reviews, customers praise customer service and ease of use"
+      },
+      "https://trickle.so/blog/lovable-ai-review": {
+        "id": 34,
+        "publisher": "Trickle",
+        "url": "https://trickle.so/blog/lovable-ai-review",
+        "title": "Lovable AI Review: The Good, Bad & Pricing",
+        "info": "Comprehensive review of Lovable AI with pricing ($20-100/month), features, and ARR of £13.5 million achieved in 3 months"
+      },
+      "https://www.flow.ninja/blog/framer-vs-webflow": {
+        "id": 35,
+        "publisher": "Flow Ninja",
+        "url": "https://www.flow.ninja/blog/framer-vs-webflow",
+        "title": "Framer vs Webflow: Expert Deep Dive",
+        "info": "Detailed comparison covering pricing, features, CMS capabilities, SEO tools, and AI implementation for both platforms"
+      },
+      "https://market.us/report/ai-powered-website-builder-market/": {
+        "id": 36,
+        "publisher": "Market.us",
+        "url": "https://market.us/report/ai-powered-website-builder-market/",
+        "title": "AI-Powered Website Builder Market Size",
+        "info": "Market projected to reach $31.5 billion by 2033 from $3.17 billion in 2023, with 25.80% CAGR growth rate"
+      }
+    },
+    "AI Website Generator Market Analysis": {
+      "https://market.us/report/ai-powered-website-builder-market/": {
+        "id": 37,
+        "publisher": "Market.us",
+        "url": "https://market.us/report/ai-powered-website-builder-market/",
+        "title": "AI-Powered Website Builder Market Size | CAGR of 25%",
+        "info": "Market projected to reach USD 31.5 billion by 2033, growing at 25.80% CAGR. North America holds 40.5% market share. SMEs represent 63% of market demand."
+      },
+      "https://virtuemarketresearch.com/report/ai-website-builder-tools-market": {
+        "id": 38,
+        "publisher": "Virtue Market Research",
+        "url": "https://virtuemarketresearch.com/report/ai-website-builder-tools-market",
+        "title": "AI Website Builder Tools Market | Size, Share, Growth | 2025 - 2030",
+        "info": "Market valued at USD 3.17 billion in 2023, projected to reach USD 31.49 billion by 2030."
+      },
+      "https://www.mordorintelligence.com/industry-reports/website-builders-market": {
+        "id": 39,
+        "publisher": "Mordor Intelligence",
+        "url": "https://www.mordorintelligence.com/industry-reports/website-builders-market",
+        "title": "Website Builders Market Size, Share, Growth & Research Report",
+        "info": "Traditional website builders market expected to reach USD 6.68 billion by 2030 at 16.90% CAGR. Freemium tier captures 38.52% demand."
+      },
+      "https://fritz.ai/wix-adi-review/": {
+        "id": 40,
+        "publisher": "Fritz.ai",
+        "url": "https://fritz.ai/wix-adi-review/",
+        "title": "Wix ADI Review: Is the AI Website Builder a Good Choice in 2024?",
+        "info": "Wix ADI pricing ranges from $16/month (Light) to $159/month (Business Elite). Features AI design generation, grid-based editor, e-commerce integration."
+      },
+      "https://www.luciddms.com/website-builders/bookmark": {
+        "id": 41,
+        "publisher": "LucidDMS",
+        "url": "https://www.luciddms.com/website-builders/bookmark",
+        "title": "Bookmark: A Review of the AI Powered Website Builder",
+        "info": "Bookmark offers affordable pricing but has limitations in customization, third-party integrations, and SEO control. User reviews mixed on flexibility."
+      },
+      "https://www.elegantthemes.com/blog/business/wix-vs-framer": {
+        "id": 42,
+        "publisher": "Elegant Themes",
+        "url": "https://www.elegantthemes.com/blog/business/wix-vs-framer",
+        "title": "Wix vs Framer: Comparing Popular AI Website Builders (2025)",
+        "info": "Wix starts at $17/month, Framer at $5/month. Framer offers more design flexibility for professionals, Wix better for beginners."
+      },
+      "https://www.pagecloud.com/blog/what-happened-to-the-grid": {
+        "id": 43,
+        "publisher": "Pagecloud",
+        "url": "https://www.pagecloud.com/blog/what-happened-to-the-grid",
+        "title": "What happened to the Grid? Does the AI site builder still exist?",
+        "info": "The Grid raised $10.6M but failed due to limited user control over AI designs. Company effectively defunct as of March 2019."
+      },
+      "https://mycodelesswebsite.com/ai-website-builders-statistics/": {
+        "id": 44,
+        "publisher": "My Codeless Website",
+        "url": "https://mycodelesswebsite.com/ai-website-builders-statistics/",
+        "title": "AI Website Builders Statistics 2025 - 25 Interesting Figures",
+        "info": "SMEs represent 63% of users. 67.39% of business owners prefer AI builders for exceeding client expectations. 62% prefer agencies using AI builders."
+      }
+    }
+  }
+}
