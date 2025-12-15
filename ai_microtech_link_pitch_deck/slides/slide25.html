@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Risks & Mitigation - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 48px 0;
+            color: var(--text-primary);
+        }
+
+        .risk-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            flex: 1;
+        }
+
+        .risk-card {
+            background: var(--bg-secondary);
+            border-radius: 8px;
+            padding: 24px;
+            border-left: 4px solid #EF5350; /* Red for risk */
+        }
+
+        .risk-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .risk-title {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .mitigation-section {
+            background: rgba(139, 175, 208, 0.05);
+            padding: 16px;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent-primary);
+        }
+
+        .mit-label {
+            font-size: 12px;
+            color: var(--accent-primary);
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .mit-text {
+            font-size: 16px;
+            color: var(--text-primary);
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Risks & Mitigations</h2>
+        
+        <div class="risk-grid">
+            <!-- Risk 1 -->
+            <div class="risk-card">
+                <div class="risk-header">
+                    <i data-lucide="lock" color="#EF5350"></i>
+                    <span class="risk-title">Vendor Lock-In Fears</span>
+                </div>
+                <p style="color: #999; margin-bottom: 16px;">Users are hesitant to build on platforms they can't leave.</p>
+                <div class="mitigation-section">
+                    <div class="mit-label">Mitigation</div>
+                    <div class="mit-text">Code Export Guarantee. We offer full React/HTML export on all paid plans.</div>
+                </div>
+            </div>
+
+            <!-- Risk 2 -->
+            <div class="risk-card">
+                <div class="risk-header">
+                    <i data-lucide="alert-triangle" color="#EF5350"></i>
+                    <div class="risk-title">AI Hallucinations</div>
+                </div>
+                <p style="color: #999; margin-bottom: 16px;">AI generating fake data or irrelevant copy.</p>
+                <div class="mitigation-section">
+                    <div class="mit-label">Mitigation</div>
+                    <div class="mit-text">RAG Integration. We ground generation in user-provided documents and factual context.</div>
+                </div>
+            </div>
+
+            <!-- Risk 3 -->
+            <div class="risk-card">
+                <div class="risk-header">
+                    <i data-lucide="server" color="#EF5350"></i>
+                    <div class="risk-title">Inference Costs</div>
+                </div>
+                <p style="color: #999; margin-bottom: 16px;">High AI compute costs eroding margins.</p>
+                <div class="mitigation-section">
+                    <div class="mit-label">Mitigation</div>
+                    <div class="mit-text">Hybrid Model + Credits. Heavy tasks are billed via credits; lighter tasks run on optimized models.</div>
+                </div>
+            </div>
+
+            <!-- Risk 4 -->
+            <div class="risk-card">
+                <div class="risk-header">
+                    <i data-lucide="shield" color="#EF5350"></i>
+                    <div class="risk-title">Platform Security</div>
+                </div>
+                <p style="color: #999; margin-bottom: 16px;">Vulnerabilities in generated code.</p>
+                <div class="mitigation-section">
+                    <div class="mit-label">Mitigation</div>
+                    <div class="mit-text">Security-by-Design. Pre-vetted component library and automated security scanning.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">25</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

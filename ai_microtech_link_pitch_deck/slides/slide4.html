@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>The Solution - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            display: grid;
+            grid-template-columns: 45% 55%;
+            height: 100%;
+            padding: 64px 96px;
+            box-sizing: border-box;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .left-content h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 24px 0;
+            color: var(--text-primary);
+        }
+
+        .left-content p {
+            font-size: 24px;
+            line-height: 1.5;
+            color: var(--text-secondary);
+            margin-bottom: 48px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 32px;
+        }
+
+        .feature-icon {
+            color: var(--accent-primary);
+            margin-right: 16px;
+            margin-top: 4px;
+        }
+
+        .feature-text {
+            font-size: 20px;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .feature-sub {
+            font-size: 16px;
+            color: var(--text-secondary);
+            margin-top: 4px;
+            display: block;
+        }
+
+        /* Right Side Visualization */
+        .right-viz {
+            position: relative;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .central-circle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(139,175,208,0.2) 0%, rgba(139,175,208,0) 70%);
+            border: 2px solid var(--accent-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 24px;
+            color: var(--text-primary);
+            box-shadow: 0 0 40px rgba(139,175,208,0.1);
+            position: relative;
+            z-index: 2;
+        }
+
+        .satellite {
+            position: absolute;
+            background: var(--bg-secondary);
+            padding: 16px 24px;
+            border-radius: 8px;
+            border: 1px solid #3D3D3D;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        .s1 { top: 20px; left: 0; }
+        .s2 { top: 20px; right: 0; }
+        .s3 { bottom: 60px; left: 80px; }
+
+        .connector {
+            position: absolute;
+            background-color: #3D3D3D;
+            z-index: 1;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="left-content">
+            <h2>The Solution:<br>Strategy-Aware AI</h2>
+            <p>We don't just generate pixels. We generate business outcomes. Our AI understands strategy, structure, and SEO before it writes a single line of code.</p>
+            
+            <div class="feature-item">
+                <i data-lucide="brain-circuit" class="feature-icon"></i>
+                <div>
+                    <span class="feature-text">Semantic Understanding</span>
+                    <span class="feature-sub">Aligns design with business goals (e.g., Lead Gen vs. Brand Awareness).</span>
+                </div>
+            </div>
+            
+            <div class="feature-item">
+                <i data-lucide="zap" class="feature-icon"></i>
+                <div>
+                    <span class="feature-text">Performance Native</span>
+                    <span class="feature-sub">Guaranteed 95+ Google Lighthouse scores out of the box.</span>
+                </div>
+            </div>
+
+            <div class="feature-item">
+                <i data-lucide="lock-open" class="feature-icon"></i>
+                <div>
+                    <span class="feature-text">Zero Lock-in</span>
+                    <span class="feature-sub">Full code export and ownership. Your data is yours.</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-viz">
+            <div class="central-circle">
+                AI Microtech<br>Link
+            </div>
+            
+            <div class="satellite s1">
+                <i data-lucide="search" color="#8BAFD0" size="20"></i> SEO Strategy
+            </div>
+            <div class="satellite s2">
+                <i data-lucide="smartphone" color="#8BAFD0" size="20"></i> Mobile First
+            </div>
+            <div class="satellite s3">
+                <i data-lucide="bar-chart-3" color="#8BAFD0" size="20"></i> Conversion Funnel
+            </div>
+        </div>
+    </div>
+    <div class="page-num">04</div>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

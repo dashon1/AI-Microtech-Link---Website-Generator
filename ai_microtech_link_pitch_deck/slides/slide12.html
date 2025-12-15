@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Product Architecture - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 64px 0;
+            text-align: center;
+        }
+
+        .flow-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            flex: 1;
+        }
+
+        .flow-step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 220px;
+        }
+
+        .step-box {
+            width: 100%;
+            height: 160px;
+            background: var(--bg-secondary);
+            border: 1px solid #3D3D3D;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            position: relative;
+        }
+
+        .step-box.core {
+            border: 2px solid var(--accent-primary);
+            background: linear-gradient(180deg, var(--bg-secondary) 0%, rgba(139, 175, 208, 0.1) 100%);
+            height: 200px; /* Slightly larger */
+            width: 240px;
+        }
+
+        .step-icon {
+            color: var(--accent-primary);
+            margin-bottom: 16px;
+        }
+
+        .step-title {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .arrow {
+            color: #666;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Architecture: The "Brain" First Approach</h2>
+        
+        <div class="flow-container">
+            <!-- Step 1 -->
+            <div class="flow-step">
+                <div class="step-box">
+                    <i data-lucide="user-plus" class="step-icon" size="32"></i>
+                    <div class="step-title">User Intent</div>
+                    <div class="step-desc">Natural language input describing business goals & target audience.</div>
+                </div>
+            </div>
+
+            <!-- Arrow -->
+            <i data-lucide="arrow-right" class="arrow" size="32"></i>
+
+            <!-- Step 2 (Core) -->
+            <div class="flow-step">
+                <div class="step-box core">
+                    <i data-lucide="brain-circuit" class="step-icon" size="48"></i>
+                    <div class="step-title">Strategy Engine</div>
+                    <div class="step-desc">Determines site map, conversion funnel, and SEO structure before design.</div>
+                </div>
+            </div>
+
+            <!-- Arrow -->
+            <i data-lucide="arrow-right" class="arrow" size="32"></i>
+
+            <!-- Step 3 -->
+            <div class="flow-step">
+                <div class="step-box">
+                    <i data-lucide="layout" class="step-icon" size="32"></i>
+                    <div class="step-title">Generator</div>
+                    <div class="step-desc">Assembles UI components and writes semantic, optimized code.</div>
+                </div>
+            </div>
+
+            <!-- Arrow -->
+            <i data-lucide="arrow-right" class="arrow" size="32"></i>
+
+            <!-- Step 4 -->
+            <div class="flow-step">
+                <div class="step-box">
+                    <i data-lucide="globe" class="step-icon" size="32"></i>
+                    <div class="step-title">Live Site</div>
+                    <div class="step-desc">High-performance, SEO-ready website.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">12</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

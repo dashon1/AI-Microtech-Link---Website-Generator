@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Competitive Landscape - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 48px 0;
+            color: var(--text-primary);
+        }
+
+        .archetypes-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 32px;
+            flex: 1;
+        }
+
+        .archetype-card {
+            background: var(--bg-secondary);
+            border: 1px solid #2D2D2D;
+            border-radius: 8px;
+            padding: 24px;
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .icon-box {
+            width: 56px;
+            height: 56px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-primary);
+        }
+
+        .card-content h3 {
+            margin: 0 0 8px 0;
+            font-family: var(--font-heading);
+            font-size: 20px;
+        }
+
+        .card-content p {
+            margin: 0;
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .examples {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Competitive Landscape</h2>
+        
+        <div class="archetypes-grid">
+            <!-- Easy AI -->
+            <div class="archetype-card">
+                <div class="icon-box"><i data-lucide="smile"></i></div>
+                <div class="card-content">
+                    <h3>Easy AI</h3>
+                    <p>Conversational generation for absolute beginners. Lacks deep customization or strategic intent.</p>
+                    <div class="examples">Examples: Wix, Jimdo</div>
+                </div>
+            </div>
+
+            <!-- Pro AI -->
+            <div class="archetype-card">
+                <div class="icon-box"><i data-lucide="pen-tool"></i></div>
+                <div class="card-content">
+                    <h3>Pro AI</h3>
+                    <p>Design-first tools for professionals. Powerful visual control but high learning curve.</p>
+                    <div class="examples">Examples: Framer, Webflow</div>
+                </div>
+            </div>
+
+            <!-- Speed-First -->
+            <div class="archetype-card">
+                <div class="icon-box"><i data-lucide="zap"></i></div>
+                <div class="card-content">
+                    <h3>Speed-First AI</h3>
+                    <p>Generates sites in < 30 seconds. Great for MVPs, but extremely rigid templates.</p>
+                    <div class="examples">Examples: Durable, Mixo</div>
+                </div>
+            </div>
+
+            <!-- Code-First -->
+            <div class="archetype-card">
+                <div class="icon-box"><i data-lucide="code-2"></i></div>
+                <div class="card-content">
+                    <h3>Code-First AI</h3>
+                    <p>Generates raw code for developers. Powerful but requires technical environment.</p>
+                    <div class="examples">Examples: Lovable, V0</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">21</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

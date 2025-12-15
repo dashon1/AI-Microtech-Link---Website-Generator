@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Pricing Strategy - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 40px 0;
+            text-align: center;
+        }
+
+        .pricing-grid {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            align-items: stretch;
+            flex: 1;
+        }
+
+        .price-card {
+            background: var(--bg-secondary);
+            border: 1px solid #2D2D2D;
+            border-radius: 8px;
+            padding: 32px 24px;
+            width: 240px;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .price-card.popular {
+            border: 2px solid var(--accent-primary);
+            background: linear-gradient(180deg, #252525 0%, #1E1E1E 100%);
+            transform: scale(1.05);
+            z-index: 2;
+        }
+
+        .pop-tag {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--accent-primary);
+            color: #000;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 12px;
+            text-transform: uppercase;
+        }
+
+        .plan-name {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+
+        .price {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+            font-family: var(--font-heading);
+        }
+
+        .price span {
+            font-size: 16px;
+            font-weight: 400;
+            color: var(--text-secondary);
+        }
+
+        .features {
+            margin-top: 24px;
+            list-style: none;
+            padding: 0;
+            flex: 1;
+        }
+
+        .features li {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .features li i {
+            color: var(--accent-primary);
+            width: 16px;
+            height: 16px;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Pricing Strategy</h2>
+        
+        <div class="pricing-grid">
+            <!-- Free -->
+            <div class="price-card">
+                <div class="plan-name">Explorer</div>
+                <div class="price">$0 <span>/mo</span></div>
+                <ul class="features">
+                    <li><i data-lucide="check"></i> 1 Draft Site</li>
+                    <li><i data-lucide="check"></i> Limited AI Credits</li>
+                    <li><i data-lucide="check"></i> Subdomain only</li>
+                </ul>
+            </div>
+
+            <!-- Creator -->
+            <div class="price-card popular">
+                <div class="pop-tag">Core Target</div>
+                <div class="plan-name">Creator</div>
+                <div class="price">$20 <span>/mo</span></div>
+                <ul class="features">
+                    <li><i data-lucide="check"></i> Custom Domain</li>
+                    <li><i data-lucide="check"></i> Core SEO Tools</li>
+                    <li><i data-lucide="check"></i> 50 AI Credits/mo</li>
+                    <li><i data-lucide="check"></i> Remove Branding</li>
+                </ul>
+            </div>
+
+            <!-- Pro -->
+            <div class="price-card">
+                <div class="plan-name">Pro</div>
+                <div class="price">$50 <span>/mo</span></div>
+                <ul class="features">
+                    <li><i data-lucide="check"></i> Advanced Analytics</li>
+                    <li><i data-lucide="check"></i> E-commerce</li>
+                    <li><i data-lucide="check"></i> 200 AI Credits/mo</li>
+                    <li><i data-lucide="check"></i> Priority Support</li>
+                </ul>
+            </div>
+
+            <!-- Agency -->
+            <div class="price-card">
+                <div class="plan-name">Scaler</div>
+                <div class="price">$40 <span>/seat</span></div>
+                <ul class="features">
+                    <li><i data-lucide="check"></i> Multi-site Dash</li>
+                    <li><i data-lucide="check"></i> White-labeling</li>
+                    <li><i data-lucide="check"></i> Shared Credit Pool</li>
+                    <li><i data-lucide="check"></i> Role Permissions</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">17</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

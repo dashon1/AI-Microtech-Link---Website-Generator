@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Growth Drivers - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 48px 0;
+            color: var(--text-primary);
+        }
+
+        .drivers-container {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .driver-item {
+            background: var(--bg-secondary);
+            border: 1px solid #2D2D2D;
+            border-radius: 12px;
+            padding: 32px;
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .driver-icon {
+            width: 64px;
+            height: 64px;
+            background: rgba(139, 175, 208, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-primary);
+            flex-shrink: 0;
+        }
+
+        .driver-content h3 {
+            margin: 0 0 8px 0;
+            font-family: var(--font-heading);
+            font-size: 24px;
+        }
+
+        .driver-content p {
+            margin: 0;
+            font-size: 18px;
+            color: var(--text-secondary);
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Key Growth Drivers</h2>
+        
+        <div class="drivers-container">
+            <div class="driver-item">
+                <div class="driver-icon"><i data-lucide="share-2" size="32"></i></div>
+                <div class="driver-content">
+                    <h3>Viral Product Loops</h3>
+                    <p>Free tier users publish sites with "Powered by AI Microtech Link" badges, driving low-cost organic acquisition.</p>
+                </div>
+            </div>
+
+            <div class="driver-item">
+                <div class="driver-icon"><i data-lucide="briefcase" size="32"></i></div>
+                <div class="driver-content">
+                    <h3>Agency Partnerships</h3>
+                    <p>Certifying agencies to resell our platform allows us to capture high-value SME clients at scale.</p>
+                </div>
+            </div>
+
+            <div class="driver-item">
+                <div class="driver-icon"><i data-lucide="blocks" size="32"></i></div>
+                <div class="driver-content">
+                    <h3>API Ecosystem</h3>
+                    <p>Opening our API allows third-party developers to build niche industry templates (e.g., Real Estate, Restaurants).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">27</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

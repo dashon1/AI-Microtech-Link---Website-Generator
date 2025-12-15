@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Contact - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .slide-container {
+            padding: 64px;
+            text-align: center;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+        
+        .logo i { color: var(--accent-primary); }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 64px;
+            margin: 0 0 32px 0;
+        }
+
+        .contact-info {
+            font-size: 24px;
+            color: var(--text-secondary);
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .cta-button {
+            background-color: var(--accent-primary);
+            color: #000;
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 20px;
+            padding: 16px 48px;
+            border-radius: 4px;
+            margin-top: 64px;
+            display: inline-block;
+            text-decoration: none;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="logo">
+            <i data-lucide="cpu" size="40"></i>
+            AI Microtech Link
+        </div>
+
+        <h2>Join the Revolution</h2>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <i data-lucide="mail"></i> contact@aimicrotech.link
+            </div>
+            <div class="contact-item">
+                <i data-lucide="globe"></i> www.aimicrotech.link
+            </div>
+        </div>
+
+        <a href="#" class="cta-button">Partner With Us</a>
+    </div>
+    <div class="page-num">30</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Executive Summary - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            display: grid;
+            grid-template-columns: 40% 60%;
+            height: 100%;
+            padding: 64px 96px;
+            box-sizing: border-box;
+            gap: 48px;
+        }
+
+        /* Left Column */
+        .left-col {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 54px;
+            font-weight: 700;
+            margin: 0 0 32px 0;
+            color: var(--text-primary);
+            line-height: 1.1;
+        }
+
+        .intro-text {
+            font-size: 24px;
+            line-height: 1.5;
+            color: var(--text-secondary);
+        }
+
+        /* Right Column */
+        .right-col {
+            background-color: var(--bg-secondary);
+            border-radius: 12px;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border: 1px solid #2D2D2D;
+        }
+
+        .stat-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .stat-row:last-child {
+            margin-bottom: 0;
+        }
+
+        .icon-box {
+            width: 64px;
+            height: 64px;
+            background-color: rgba(139, 175, 208, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 24px;
+            flex-shrink: 0;
+        }
+
+        .icon-box i {
+            color: var(--accent-primary);
+            width: 32px;
+            height: 32px;
+        }
+
+        .stat-content h3 {
+            font-family: var(--font-heading);
+            font-size: 32px;
+            margin: 0 0 8px 0;
+            color: var(--text-primary);
+        }
+
+        .stat-content p {
+            font-size: 20px;
+            margin: 0;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+        
+        .highlight {
+            color: var(--accent-primary);
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="left-col">
+            <h2>Executive<br>Summary</h2>
+            <p class="intro-text">
+                The website builder market is booming, yet SMEs remain underserved by tools that sacrifice performance for ease of use. AI Microtech Link bridges this gap.
+            </p>
+        </div>
+        <div class="right-col">
+            <div class="stat-row">
+                <div class="icon-box"><i data-lucide="trending-up"></i></div>
+                <div class="stat-content">
+                    <h3>$31.5 Billion Opportunity</h3>
+                    <p>Market projected to grow at <span class="highlight">25.8% CAGR</span> through 2033, driven by SME adoption.</p>
+                </div>
+            </div>
+            <div class="stat-row">
+                <div class="icon-box"><i data-lucide="target"></i></div>
+                <div class="stat-content">
+                    <h3>Underserved Core</h3>
+                    <p>SMEs represent <span class="highlight">63% of the market</span> but lack tools that offer both speed and strategy.</p>
+                </div>
+            </div>
+            <div class="stat-row">
+                <div class="icon-box"><i data-lucide="cpu"></i></div>
+                <div class="stat-content">
+                    <h3>Strategy-Aware AI</h3>
+                    <p>Our unique solution delivers <span class="highlight">SEO-grade performance</span> and business logic, not just pixels.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">02</div>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

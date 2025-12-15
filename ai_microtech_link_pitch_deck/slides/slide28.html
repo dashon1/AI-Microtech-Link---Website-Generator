@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>The Team - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 64px 0;
+            text-align: center;
+        }
+
+        .team-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .member-card {
+            background: var(--bg-secondary);
+            border: 1px solid #2D2D2D;
+            border-radius: 12px;
+            padding: 40px 24px;
+            width: 280px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .avatar {
+            width: 120px;
+            height: 120px;
+            background: #333;
+            border-radius: 50%;
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            border: 2px solid var(--accent-primary);
+        }
+
+        .name {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .role {
+            font-size: 16px;
+            color: var(--accent-primary);
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .bio {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Leadership Team</h2>
+        
+        <div class="team-grid">
+            <!-- CEO -->
+            <div class="member-card">
+                <div class="avatar"><i data-lucide="user" size="64"></i></div>
+                <div class="name">Sarah Chen</div>
+                <div class="role">CEO & Co-Founder</div>
+                <div class="bio">Ex-Product Lead at Shopify. 10+ years in SaaS scaling. Built 2 successful exits.</div>
+            </div>
+
+            <!-- CTO -->
+            <div class="member-card">
+                <div class="avatar"><i data-lucide="code" size="64"></i></div>
+                <div class="name">David Rossi</div>
+                <div class="role">CTO</div>
+                <div class="bio">AI Researcher & Full Stack Architect. Former Engineering Manager at Vercel.</div>
+            </div>
+
+            <!-- CMO -->
+            <div class="member-card">
+                <div class="avatar"><i data-lucide="trending-up" size="64"></i></div>
+                <div class="name">Elena Volkov</div>
+                <div class="role">Head of Growth</div>
+                <div class="bio">Growth Hacking Expert. Scaled B2B SaaS from $0 to $10M ARR via PLG motions.</div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">28</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

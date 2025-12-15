@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Go To Market - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 80px 0;
+        }
+
+        .timeline {
+            position: relative;
+            flex: 1;
+            display: flex;
+            align-items: center;
+        }
+
+        .timeline-bar {
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #3D3D3D;
+            z-index: 0;
+        }
+
+        .phase {
+            position: relative;
+            z-index: 1;
+            flex: 1;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .phase-node {
+            width: 24px;
+            height: 24px;
+            background: var(--bg-primary);
+            border: 4px solid var(--accent-primary);
+            border-radius: 50%;
+            margin-bottom: 24px;
+        }
+
+        .phase-top {
+            position: absolute;
+            top: -120px;
+            width: 100%;
+        }
+
+        .phase-title {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--accent-primary);
+        }
+
+        .phase-desc {
+            font-size: 16px;
+            color: var(--text-secondary);
+            padding: 0 20px;
+            line-height: 1.4;
+        }
+        
+        .phase-bottom {
+            position: absolute;
+            top: 60px;
+            width: 100%;
+        }
+        
+        .action-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            display: inline-block;
+        }
+        
+        .action-list li {
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .action-list li i {
+            color: var(--accent-primary);
+            width: 14px;
+            height: 14px;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Go-To-Market Strategy</h2>
+        
+        <div class="timeline">
+            <div class="timeline-bar"></div>
+
+            <!-- Phase 1 -->
+            <div class="phase">
+                <div class="phase-top">
+                    <div class="phase-title">Phase 1</div>
+                    <div class="phase-desc">Product-Led Growth</div>
+                </div>
+                <div class="phase-node"></div>
+                <div class="phase-bottom">
+                    <ul class="action-list">
+                        <li><i data-lucide="check"></i> Free Tier Launch</li>
+                        <li><i data-lucide="check"></i> "Build in Public" Campaign</li>
+                        <li><i data-lucide="check"></i> Viral Template Library</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="phase">
+                <div class="phase-top">
+                    <div class="phase-title">Phase 2</div>
+                    <div class="phase-desc">Inbound Machine</div>
+                </div>
+                <div class="phase-node"></div>
+                <div class="phase-bottom">
+                     <ul class="action-list">
+                        <li><i data-lucide="check"></i> Educational Content Hub</li>
+                        <li><i data-lucide="check"></i> SEO Comparison Pages</li>
+                        <li><i data-lucide="check"></i> Influencer Partnerships</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="phase">
+                <div class="phase-top">
+                    <div class="phase-title">Phase 3</div>
+                    <div class="phase-desc">Agency Ecosystem</div>
+                </div>
+                <div class="phase-node"></div>
+                <div class="phase-bottom">
+                     <ul class="action-list">
+                        <li><i data-lucide="check"></i> Certified Partner Program</li>
+                        <li><i data-lucide="check"></i> White-label Features</li>
+                        <li><i data-lucide="check"></i> Marketplace Launch</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">19</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+{
+  "name": "AI Microtech Link Dark",
+  "version": "1.0.0",
+  "tokens": {
+    "color": {
+      "bg": {
+        "page": { "value": "#0B1120", "type": "color" },
+        "surface": { "value": "#1E293B", "type": "color" },
+        "surfaceHover": { "value": "#334155", "type": "color" }
+      },
+      "primary": {
+        "main": { "value": "#6366F1", "type": "color" },
+        "hover": { "value": "#4F46E5", "type": "color" },
+        "glow": { "value": "rgba(99, 102, 241, 0.5)", "type": "color" }
+      },
+      "text": {
+        "primary": { "value": "#F8FAFC", "type": "color" },
+        "secondary": { "value": "#94A3B8", "type": "color" },
+        "accent": { "value": "#818CF8", "type": "color" }
+      },
+      "semantic": {
+        "success": { "value": "#10B981", "type": "color" },
+        "error": { "value": "#EF4444", "type": "color" },
+        "border": { "value": "#1E293B", "type": "color" }
+      }
+    },
+    "typography": {
+      "family": {
+        "sans": { "value": "Inter, system-ui, -apple-system, sans-serif", "type": "fontFamily" }
+      },
+      "size": {
+        "hero": { "value": "72px", "type": "fontSize" },
+        "h1": { "value": "48px", "type": "fontSize" },
+        "h2": { "value": "32px", "type": "fontSize" },
+        "h3": { "value": "24px", "type": "fontSize" },
+        "bodyLg": { "value": "20px", "type": "fontSize" },
+        "body": { "value": "16px", "type": "fontSize" },
+        "sm": { "value": "14px", "type": "fontSize" }
+      },
+      "weight": {
+        "regular": { "value": "400", "type": "fontWeight" },
+        "medium": { "value": "500", "type": "fontWeight" },
+        "semibold": { "value": "600", "type": "fontWeight" },
+        "bold": { "value": "700", "type": "fontWeight" }
+      },
+      "lineHeight": {
+        "tight": { "value": "1.1", "type": "lineHeight" },
+        "snug": { "value": "1.3", "type": "lineHeight" },
+        "normal": { "value": "1.5", "type": "lineHeight" },
+        "relaxed": { "value": "1.6", "type": "lineHeight" }
+      }
+    },
+    "spacing": {
+      "xs": { "value": "4px", "type": "spacing" },
+      "sm": { "value": "8px", "type": "spacing" },
+      "md": { "value": "16px", "type": "spacing" },
+      "lg": { "value": "32px", "type": "spacing" },
+      "xl": { "value": "64px", "type": "spacing" },
+      "2xl": { "value": "128px", "type": "spacing" }
+    },
+    "borderRadius": {
+      "sm": { "value": "8px", "type": "borderRadius" },
+      "md": { "value": "12px", "type": "borderRadius" },
+      "lg": { "value": "16px", "type": "borderRadius" },
+      "full": { "value": "9999px", "type": "borderRadius" }
+    },
+    "boxShadow": {
+      "card": { "value": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)", "type": "boxShadow" },
+      "glow": { "value": "0 0 20px rgba(99, 102, 241, 0.5)", "type": "boxShadow" },
+      "elevator": { "value": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)", "type": "boxShadow" }
+    },
+    "animation": {
+      "duration": {
+        "fast": { "value": "150ms", "type": "time" },
+        "normal": { "value": "250ms", "type": "time" },
+        "slow": { "value": "500ms", "type": "time" }
+      },
+      "easing": {
+        "default": { "value": "cubic-bezier(0.4, 0, 0.2, 1)", "type": "cubicBezier" }
+      }
+    }
+  }
+}

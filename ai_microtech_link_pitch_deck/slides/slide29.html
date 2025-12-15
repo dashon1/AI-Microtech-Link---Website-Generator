@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>The Ask - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            display: grid;
+            grid-template-columns: 40% 60%;
+            height: 100%;
+            padding: 64px 96px;
+            box-sizing: border-box;
+            gap: 48px;
+            align-items: center;
+        }
+
+        .left-col h2 {
+            font-family: var(--font-heading);
+            font-size: 56px;
+            margin: 0 0 16px 0;
+            color: var(--text-primary);
+        }
+
+        .amount {
+            font-family: var(--font-heading);
+            font-size: 96px;
+            color: var(--accent-primary);
+            font-weight: 700;
+            margin-bottom: 32px;
+            line-height: 1;
+        }
+
+        .use-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 32px;
+        }
+
+        .use-list li {
+            margin-bottom: 16px;
+            font-size: 20px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .chart-container {
+            position: relative;
+            height: 400px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="left-col">
+            <h2>The Ask</h2>
+            <div class="amount">$5.0M</div>
+            <p style="font-size: 24px; color: #fff;">Seed Round</p>
+            
+            <ul class="use-list">
+                <li><span class="dot" style="background: #8BAFD0;"></span> 40% Engineering (R&D)</li>
+                <li><span class="dot" style="background: #5374AC;"></span> 30% Growth & Marketing</li>
+                <li><span class="dot" style="background: #E89856;"></span> 30% Operations & Team</li>
+            </ul>
+        </div>
+
+        <div class="chart-container">
+            <canvas id="askChart"></canvas>
+        </div>
+    </div>
+    <div class="page-num">29</div>
+
+    <script>
+        const ctx = document.getElementById('askChart').getContext('2d');
+        
+        new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Engineering', 'Growth', 'Operations'],
+                datasets: [{
+                    data: [40, 30, 30],
+                    backgroundColor: ['#8BAFD0', '#5374AC', '#E89856'],
+                    borderWidth: 0,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '70%',
+                plugins: {
+                    legend: { display: false }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

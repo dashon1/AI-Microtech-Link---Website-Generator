@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Persona Needs Matrix - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 32px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 20px;
+            margin-top: 24px;
+        }
+
+        th {
+            text-align: left;
+            padding: 20px;
+            border-bottom: 2px solid #3D3D3D;
+            color: var(--accent-primary);
+            font-family: var(--font-heading);
+        }
+
+        td {
+            padding: 20px;
+            border-bottom: 1px solid #2D2D2D;
+            color: var(--text-primary);
+        }
+
+        tr:nth-child(even) {
+            background-color: var(--bg-secondary);
+        }
+
+        .priority-critical {
+            color: #8BAFD0;
+            font-weight: 700;
+        }
+
+        .priority-high {
+            color: #E8E8E8;
+            font-weight: 500;
+        }
+        
+        .priority-med {
+            color: #666;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Feature Priority by Segment</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature Requirement</th>
+                    <th>SMBs</th>
+                    <th>Entrepreneurs</th>
+                    <th>Freelancers</th>
+                    <th>Agencies</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ease of Use</td>
+                    <td class="priority-critical">CRITICAL</td>
+                    <td class="priority-high">High</td>
+                    <td class="priority-med">Medium</td>
+                    <td class="priority-med">Medium</td>
+                </tr>
+                <tr>
+                    <td>Speed to Launch</td>
+                    <td class="priority-high">High</td>
+                    <td class="priority-critical">CRITICAL</td>
+                    <td class="priority-high">High</td>
+                    <td class="priority-high">High</td>
+                </tr>
+                <tr>
+                    <td>Built-in SEO</td>
+                    <td class="priority-critical">CRITICAL</td>
+                    <td class="priority-high">High</td>
+                    <td class="priority-high">High</td>
+                    <td class="priority-critical">CRITICAL</td>
+                </tr>
+                <tr>
+                    <td>Customization</td>
+                    <td class="priority-med">Medium</td>
+                    <td class="priority-med">Medium</td>
+                    <td class="priority-high">High</td>
+                    <td class="priority-critical">CRITICAL</td>
+                </tr>
+                <tr>
+                    <td>Cost Sensitivity</td>
+                    <td class="priority-critical">CRITICAL</td>
+                    <td class="priority-critical">CRITICAL</td>
+                    <td class="priority-high">High</td>
+                    <td class="priority-med">Medium</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="page-num">09</div>
+</body>
+</html>

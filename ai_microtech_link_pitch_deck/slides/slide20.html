@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Acquisition Funnel - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 48px 0;
+            text-align: center;
+        }
+
+        .funnel-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex: 1;
+            gap: 16px;
+        }
+
+        .funnel-step {
+            width: 800px;
+            background: linear-gradient(90deg, var(--bg-secondary) 0%, rgba(139, 175, 208, 0.1) 100%);
+            border: 1px solid #3D3D3D;
+            border-radius: 8px;
+            padding: 20px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .funnel-step:nth-child(2) { width: 700px; }
+        .funnel-step:nth-child(3) { width: 600px; border: 2px solid var(--accent-primary); }
+        .funnel-step:nth-child(4) { width: 500px; }
+
+        .step-name {
+            font-weight: 600;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .step-metric {
+            font-family: var(--font-heading);
+            color: var(--accent-primary);
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .step-desc {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-right: auto;
+            margin-left: 24px;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Growth & Conversion Path</h2>
+        
+        <div class="funnel-container">
+            <div class="funnel-step">
+                <div class="step-name"><i data-lucide="users"></i> Acquisition</div>
+                <div class="step-desc">Organic traffic, Content Marketing, Social</div>
+                <div class="step-metric">Top of Funnel</div>
+            </div>
+
+            <div class="funnel-step">
+                <div class="step-name"><i data-lucide="zap"></i> Activation</div>
+                <div class="step-desc">Free Tier usage, Draft generation</div>
+                <div class="step-metric">> 40% Rate</div>
+            </div>
+
+            <div class="funnel-step">
+                <div class="step-name"><i data-lucide="credit-card"></i> Revenue</div>
+                <div class="step-desc">Conversion to Paid Subscription</div>
+                <div class="step-metric">> 5% Conversion</div>
+            </div>
+
+            <div class="funnel-step">
+                <div class="step-name"><i data-lucide="repeat"></i> Expansion</div>
+                <div class="step-desc">Credit top-ups, Seat addition</div>
+                <div class="step-metric">110% NRR</div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">20</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

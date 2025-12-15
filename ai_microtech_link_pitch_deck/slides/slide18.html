@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Unit Economics - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 64px 0;
+        }
+
+        .metrics-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 48px;
+        }
+
+        .metric-col {
+            flex: 1;
+            text-align: center;
+        }
+
+        .metric-value {
+            font-family: var(--font-heading);
+            font-size: 96px;
+            font-weight: 700;
+            color: var(--accent-primary);
+            margin-bottom: 16px;
+            line-height: 1;
+        }
+
+        .metric-label {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .metric-desc {
+            font-size: 18px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .divider {
+            width: 2px;
+            background: #2D2D2D;
+            height: 200px;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Target Unit Economics</h2>
+        
+        <div class="metrics-container">
+            <div class="metric-col">
+                <div class="metric-value">3:1</div>
+                <div class="metric-label">LTV:CAC Ratio</div>
+                <div class="metric-desc">Sustainable growth target.<br>High efficiency via PLG motion.</div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="metric-col">
+                <div class="metric-value">&lt;12</div>
+                <div class="metric-label">Months Payback</div>
+                <div class="metric-desc">Rapid recovery of acquisition costs.<br>Targeting 9-10 months.</div>
+            </div>
+            
+            <div class="divider"></div>
+
+            <div class="metric-col">
+                <div class="metric-value">110%</div>
+                <div class="metric-label">Net Retention</div>
+                <div class="metric-desc">Expansion revenue from AI credits<br>and Agency seat expansion.</div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">18</div>
+</body>
+</html>

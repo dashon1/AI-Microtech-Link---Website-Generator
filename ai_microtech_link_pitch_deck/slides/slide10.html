@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Strategic Gaps - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 16px 0;
+            color: var(--text-primary);
+        }
+
+        .subtitle {
+            font-size: 24px;
+            color: var(--text-secondary);
+            margin: 0 0 48px 0;
+        }
+
+        .gap-list {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .gap-item {
+            background: var(--bg-secondary);
+            padding: 24px 32px;
+            border-radius: 8px;
+            border-left: 6px solid var(--accent-primary);
+            display: flex;
+            align-items: flex-start;
+            gap: 24px;
+        }
+
+        .gap-icon {
+            color: var(--accent-primary);
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+
+        .gap-content h3 {
+            margin: 0 0 8px 0;
+            font-family: var(--font-heading);
+            font-size: 24px;
+        }
+
+        .gap-content p {
+            margin: 0;
+            font-size: 18px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Unmet Market Needs</h2>
+        <p class="subtitle">Despite a crowded market, three critical gaps remain unaddressed.</p>
+        
+        <div class="gap-list">
+            <div class="gap-item">
+                <i data-lucide="compass" class="gap-icon" size="32"></i>
+                <div class="gap-content">
+                    <h3>Lack of Strategic Guidance</h3>
+                    <p>Competitors build what you ask for, not what you need. Users lack the marketing expertise to prompt AI for effective funnels and conversion paths.</p>
+                </div>
+            </div>
+
+            <div class="gap-item">
+                <i data-lucide="gauge" class="gap-icon" size="32"></i>
+                <div class="gap-content">
+                    <h3>The SEO Performance Myth</h3>
+                    <p>Many "SEO-friendly" builders fail Core Web Vitals tests. Businesses need guaranteed technical performance, not just meta-tag fields.</p>
+                </div>
+            </div>
+
+            <div class="gap-item">
+                <i data-lucide="unlock" class="gap-icon" size="32"></i>
+                <div class="gap-content">
+                    <h3>The Black Box Problem</h3>
+                    <p>Users fear platform lock-in. The inability to export clean code or migrate data is a major barrier to adoption for serious businesses.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">10</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

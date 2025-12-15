@@ -258,8 +258,8 @@ function App() {
               <span className="text-xl font-bold bg-gradient-to-r from-indigo-500 to-purple-500 bg-clip-text text-transparent">AI</span>
             </div>
             <div>
-              <h1 className="text-xl font-bold text-white">Website Generator</h1>
-              <p className="text-xs text-white/60">Multi-Page Support {USE_SUPABASE ? '(Supabase)' : ''}</p>
+              <h1 className="text-xl font-bold text-white">AI Microtech Link</h1>
+              <p className="text-xs text-white/60">Strategy-Aware Website Generation {USE_SUPABASE ? '(Supabase)' : ''}</p>
             </div>
           </div>
           <div className="flex items-center gap-4">
@@ -292,8 +292,8 @@ function App() {
       <main className="max-w-6xl mx-auto px-4 py-12">
         <div className="grid lg:grid-cols-2 gap-8">
           <div className="bg-white rounded-2xl shadow-2xl p-8">
-            <h2 className="text-2xl font-bold text-gray-800 mb-2">Create Multi-Page Website</h2>
-            <p className="text-gray-500 mb-6">Generate a complete website with multiple coherent pages</p>
+            <h2 className="text-2xl font-bold text-gray-800 mb-2">Create Strategy-Aware Websites</h2>
+            <p className="text-gray-500 mb-6">AI-powered multi-page websites that understand your business goals</p>
 
             <form onSubmit={handleSubmit} className="space-y-5">
               <div>
@@ -479,10 +479,10 @@ function App() {
           <h2 className="text-2xl font-bold mb-4">How It Works</h2>
           <div className="grid md:grid-cols-4 gap-6">
             {[
-              { step: '1', title: 'Configure', desc: 'Set site name, page count (1-10), and describe your vision' },
-              { step: '2', title: 'Generate', desc: 'AI creates coherent content for all pages with consistent styling' },
-              { step: '3', title: 'Package', desc: 'All HTML files are bundled into a deployment package' },
-              { step: '4', title: 'Deploy', desc: 'Your multi-page site goes live on Netlify instantly' }
+              { step: '1', title: 'Strategy Input', desc: 'Describe your business goals, target audience, and desired outcomes' },
+              { step: '2', title: 'AI Analysis', desc: 'AI analyzes your strategy and generates business-aligned content' },
+              { step: '3', title: 'Multi-Page Creation', desc: 'Generate 1-10 coherent pages with consistent branding and messaging' },
+              { step: '4', title: 'Deploy & Optimize', desc: 'Launch on Netlify with guaranteed SEO performance' }
             ].map((item) => (
               <div key={item.step} className="text-center">
                 <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
@@ -497,7 +497,7 @@ function App() {
       </main>
 
       <footer className="text-center py-6 text-white/60 text-sm">
-        <p>AI Website Generator - Multi-Page Support - Powered by Google Gemini & Netlify</p>
+        <p>AI Microtech Link - Strategy-Aware Website Generation - Powered by Google Gemini & Netlify</p>
       </footer>
     </div>
   );

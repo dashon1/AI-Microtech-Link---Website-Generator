@@ -1,2 +1,3 @@
-2025/12/13-23:58:11.708 766 Creating DB /workspace/browser/user_data/Default/Sync Data/LevelDB since it was missing.
-2025/12/13-23:58:11.732 766 Reusing MANIFEST /workspace/browser/user_data/Default/Sync Data/LevelDB/MANIFEST-000001
+2025/12/14-20:33:31.308 139e Reusing MANIFEST /workspace/browser/user_data/Default/Sync Data/LevelDB/MANIFEST-000001
+2025/12/14-20:33:31.321 139e Recovering log #3
+2025/12/14-20:33:31.383 139e Reusing old log /workspace/browser/user_data/Default/Sync Data/LevelDB/000003.log 

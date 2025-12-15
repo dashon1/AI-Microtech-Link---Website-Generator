@@ -12,28 +12,28 @@
         "id": "2",
         "content": "Create 30-page pitch deck for AI Microtech Link",
         "details": "Build comprehensive pitch deck covering: problem statement, solution, market opportunity, product demo, business model, competitive analysis, team, financial projections, and funding ask. Include professional design and compelling visuals.",
-        "status": "in_progress",
+        "status": "completed",
         "priority": "high"
       },
       "3": {
         "id": "3",
         "content": "Design and build marketing landing page",
         "details": "Create separate landing page that informs users about AI Microtech Link features and benefits, includes compelling copy, testimonials, pricing info, and signup form that redirects to the actual app.",
-        "status": "pending",
+        "status": "completed",
         "priority": "high"
       },
       "4": {
         "id": "4",
         "content": "Generate social media content and videos",
         "details": "Create YouTube social posts, 5 mini videos showcasing different app features, blog articles covering AI website generation trends, tutorials, and case studies.",
-        "status": "pending",
+        "status": "completed",
         "priority": "medium"
       },
       "5": {
         "id": "5",
         "content": "Rebrand app as AI Microtech Link",
         "details": "Update all existing app interfaces, documentation, and marketing materials to reflect the new brand name 'AI Microtech Link' with consistent branding elements.",
-        "status": "pending",
+        "status": "completed",
         "priority": "medium"
       }
     }

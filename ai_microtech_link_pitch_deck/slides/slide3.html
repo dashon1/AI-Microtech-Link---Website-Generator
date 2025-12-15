@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>The Problem - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --accent-warning: #E89856;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 16px 0;
+        }
+
+        .subtitle {
+            font-size: 24px;
+            color: var(--text-secondary);
+            margin: 0 0 64px 0;
+            max-width: 800px;
+        }
+
+        .comparison-container {
+            display: flex;
+            gap: 48px;
+            flex: 1;
+        }
+
+        .problem-card {
+            flex: 1;
+            background: var(--bg-secondary);
+            border: 1px solid #2D2D2D;
+            border-radius: 12px;
+            padding: 40px;
+            position: relative;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #2D2D2D;
+        }
+
+        .card-header i {
+            width: 32px;
+            height: 32px;
+        }
+
+        .card-title {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            font-weight: 600;
+        }
+
+        .problem-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .problem-list li {
+            margin-bottom: 24px;
+            display: flex;
+            gap: 16px;
+            font-size: 20px;
+            color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .problem-list li i {
+            color: var(--accent-warning); /* Orange for pain points */
+            min-width: 24px;
+        }
+
+        /* Specific Styling */
+        .card-left .card-header i { color: var(--accent-warning); }
+        .card-right .card-header i { color: var(--accent-primary); } /* Blue */
+
+        .card-right .problem-list li i {
+            color: #EF5350; /* Red for high complexity */
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>The Current Market Dilemma</h2>
+        <p class="subtitle">Businesses are currently forced to choose between ease of use and professional performance. There is no middle ground.</p>
+
+        <div class="comparison-container">
+            <!-- Left: Easy but Weak -->
+            <div class="problem-card card-left">
+                <div class="card-header">
+                    <i data-lucide="layout-template"></i>
+                    <span class="card-title">Basic AI Builders</span>
+                </div>
+                <ul class="problem-list">
+                    <li>
+                        <i data-lucide="x-circle"></i>
+                        <span><strong>Generic Output:</strong> "Cookie-cutter" designs that lack brand differentiation.</span>
+                    </li>
+                    <li>
+                        <i data-lucide="x-circle"></i>
+                        <span><strong>Poor SEO:</strong> Code bloat and lack of semantic structure kills search rankings.</span>
+                    </li>
+                    <li>
+                        <i data-lucide="x-circle"></i>
+                        <span><strong>Vendor Lock-in:</strong> No code export, making it impossible to scale or migrate.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right: Powerful but Complex -->
+            <div class="problem-card card-right">
+                <div class="card-header">
+                    <i data-lucide="code-2"></i>
+                    <span class="card-title">Professional Dev Tools</span>
+                </div>
+                <ul class="problem-list">
+                    <li>
+                        <i data-lucide="alert-triangle"></i>
+                        <span><strong>High Complexity:</strong> Steeper learning curve requiring design/dev expertise.</span>
+                    </li>
+                    <li>
+                        <i data-lucide="alert-triangle"></i>
+                        <span><strong>Time Intensive:</strong> Weeks to launch instead of minutes.</span>
+                    </li>
+                    <li>
+                        <i data-lucide="alert-triangle"></i>
+                        <span><strong>Expensive:</strong> High agency fees or expensive per-seat subscriptions.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">03</div>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

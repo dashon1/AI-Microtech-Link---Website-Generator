@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Target Personas - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 16px 0;
+            color: var(--text-primary);
+        }
+
+        .subtitle {
+            font-size: 24px;
+            color: var(--text-secondary);
+            margin: 0 0 48px 0;
+            max-width: 800px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            gap: 24px;
+            flex: 1;
+        }
+
+        .persona-card {
+            background: var(--bg-secondary);
+            border: 1px solid #2D2D2D;
+            border-radius: 12px;
+            padding: 24px 32px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .icon-wrapper {
+            width: 48px;
+            height: 48px;
+            border-radius: 8px;
+            background: rgba(139, 175, 208, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-primary);
+        }
+
+        .persona-name {
+            font-family: var(--font-heading);
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .persona-tag {
+            font-size: 14px;
+            color: var(--accent-primary);
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .persona-desc {
+            font-size: 16px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            flex: 1;
+        }
+
+        .pain-point {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #EF5350; /* Red for pain */
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Target User Personas</h2>
+        <p class="subtitle">Focusing on high-intent users who value performance over pure convenience.</p>
+
+        <div class="grid-container">
+            <!-- SMB -->
+            <div class="persona-card">
+                <div class="card-header">
+                    <div class="icon-wrapper"><i data-lucide="store"></i></div>
+                    <div>
+                        <div class="persona-name">The Pragmatist</div>
+                        <div class="persona-tag">Small Business Owner</div>
+                    </div>
+                </div>
+                <p class="persona-desc">Needs a credible online presence to attract local customers. Prioritizes cost and reliability.</p>
+                <div class="pain-point"><i data-lucide="alert-circle" size="16"></i> Fear of technical complexity & downtime.</div>
+            </div>
+
+            <!-- Entrepreneur -->
+            <div class="persona-card">
+                <div class="card-header">
+                    <div class="icon-wrapper"><i data-lucide="rocket"></i></div>
+                    <div>
+                        <div class="persona-name">The Validator</div>
+                        <div class="persona-tag">Startup Founder</div>
+                    </div>
+                </div>
+                <p class="persona-desc">Needs to launch an MVP rapidly to test ideas. Values speed and analytics.</p>
+                <div class="pain-point"><i data-lucide="alert-circle" size="16"></i> Wasted time on non-core admin tasks.</div>
+            </div>
+
+            <!-- Freelancer -->
+            <div class="persona-card">
+                <div class="card-header">
+                    <div class="icon-wrapper"><i data-lucide="briefcase"></i></div>
+                    <div>
+                        <div class="persona-name">The Professional</div>
+                        <div class="persona-tag">Freelance Creative</div>
+                    </div>
+                </div>
+                <p class="persona-desc">Showcasing portfolio to win clients. Needs polished aesthetics and simple management.</p>
+                <div class="pain-point"><i data-lucide="alert-circle" size="16"></i> Struggles to stand out with generic templates.</div>
+            </div>
+
+            <!-- Agency -->
+            <div class="persona-card">
+                <div class="card-header">
+                    <div class="icon-wrapper"><i data-lucide="users"></i></div>
+                    <div>
+                        <div class="persona-name">The Scaler</div>
+                        <div class="persona-tag">Digital Agency</div>
+                    </div>
+                </div>
+                <p class="persona-desc">Managing multiple client sites. Needs governance, white-labeling, and efficiency.</p>
+                <div class="pain-point"><i data-lucide="alert-circle" size="16"></i> Inefficient multi-site management workflows.</div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">06</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

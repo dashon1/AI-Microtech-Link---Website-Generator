@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1280, height=720, initial-scale=1.0">
+    <title>Business Model - AI Microtech Link</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --bg-primary: #121212;
+            --bg-secondary: #1E1E1E;
+            --text-primary: #E8E8E8;
+            --text-secondary: #B3B3B3;
+            --accent-primary: #8BAFD0;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            width: 1280px;
+            height: 720px;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            overflow: hidden;
+        }
+
+        .slide-container {
+            padding: 64px 96px;
+            height: 100%;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            margin: 0 0 48px 0;
+            text-align: center;
+        }
+
+        .model-container {
+            display: flex;
+            gap: 48px;
+            flex: 1;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .model-card {
+            background: var(--bg-secondary);
+            border: 1px solid #2D2D2D;
+            border-radius: 12px;
+            padding: 40px;
+            flex: 1;
+            height: 320px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .model-card.highlight {
+            border: 2px solid var(--accent-primary);
+            background: linear-gradient(180deg, var(--bg-secondary) 0%, rgba(139, 175, 208, 0.05) 100%);
+        }
+
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            color: var(--accent-primary);
+        }
+
+        .card-title {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .card-desc {
+            font-size: 18px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+        }
+
+        .plus-sign {
+            font-size: 64px;
+            color: var(--accent-primary);
+            font-weight: 300;
+        }
+
+        .page-num {
+            position: absolute;
+            bottom: 32px;
+            right: 48px;
+            color: #666;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <h2>Hybrid Monetization Model</h2>
+        
+        <div class="model-container">
+            <!-- Subscription -->
+            <div class="model-card">
+                <div class="icon-circle"><i data-lucide="credit-card" size="40"></i></div>
+                <div class="card-title">SaaS Subscription</div>
+                <div class="card-desc">Predictable recurring revenue (ARR) covering hosting, CMS, and core platform access.</div>
+            </div>
+
+            <div class="plus-sign">+</div>
+
+            <!-- Credits -->
+            <div class="model-card highlight">
+                <div class="icon-circle"><i data-lucide="coins" size="40"></i></div>
+                <div class="card-title">AI Credits</div>
+                <div class="card-desc">Usage-based pricing for compute-heavy AI generation. Protects margins and scales with user value.</div>
+            </div>
+        </div>
+    </div>
+    <div class="page-num">16</div>
+    <script>lucide.createIcons();</script>
+</body>
+</html>

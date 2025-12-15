@@ -1,17 +1,21 @@
-# AI Website Generator - Multi-Page Support
+# AI Microtech Link - Strategy-Aware Website Generation
 
-A full-stack application that generates and deploys multi-page AI-powered websites through a streamlined workflow.
+A full-stack application that generates and deploys strategy-aware AI-powered websites through intelligent business-focused automation.
+
+## What Makes AI Microtech Link Different?
+
+Unlike traditional website builders that use generic templates, AI Microtech Link creates websites that understand your business strategy, target audience, and conversion goals. Our AI analyzes your business requirements and generates cohesive, multi-page websites designed to drive results.
 
 ## Features
 
-- **Multi-Page Generation**: Create 1, 3, 5, 7, or custom number of pages (up to 10)
-- **Coherent Content**: All pages share consistent navigation, styling, and theme
-- **Google Gemini AI Integration**: Real API with fallback demo mode
-- **Netlify API Integration**: Real deployment with mock fallback
-- **Real ZIP Processing**: Uses archiver for multi-file packages
-- **Netlify Identity**: Auto-detects hosting for real authentication
-- **Real-time Updates**: Live deployment status polling
-- **Deployment History**: JSON-based tracking with page count
+- **Strategy-Aware AI**: Analyzes business goals and target audience for targeted content generation
+- **Multi-Page Coherence**: Creates 1-10 pages with consistent business messaging and navigation
+- **Business-Focused Content**: AI generates content aligned with your strategic objectives
+- **Google Gemini Integration**: Advanced AI for intelligent content creation
+- **Instant Deployment**: One-click deployment to Netlify with professional hosting
+- **SEO-Optimized**: Built-in performance optimization and search engine optimization
+- **Export Freedom**: Full code export with no vendor lock-in
+- **Real-time Tracking**: Live deployment status and deployment history
 
 ## Architecture
 

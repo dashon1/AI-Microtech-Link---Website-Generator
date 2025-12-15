@@ -1,2 +1,3 @@
-2025/12/13-23:58:11.805 7bf Creating DB /workspace/browser/user_data/Default/Local Storage/leveldb since it was missing.
-2025/12/13-23:58:11.846 7bf Reusing MANIFEST /workspace/browser/user_data/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/14-20:33:31.393 13c1 Reusing MANIFEST /workspace/browser/user_data/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/14-20:33:31.400 13c1 Recovering log #3
+2025/12/14-20:33:31.402 13c1 Reusing old log /workspace/browser/user_data/Default/Local Storage/leveldb/000003.log 
