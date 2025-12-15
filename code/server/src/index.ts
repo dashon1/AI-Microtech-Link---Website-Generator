@@ -153,7 +153,7 @@ Requirements:
 
     if (!response.ok) throw new Error(`Gemini API error: ${response.status}`);
     
-    const data = await response.json();
+    const data = await response.json() as any;
     let html = data.candidates?.[0]?.content?.parts?.[0]?.text || '';
     html = html.replace(/```html\n?/gi, '').replace(/```\n?/gi, '').trim();
     
@@ -395,7 +395,7 @@ async function createNetlifySite(siteName: string): Promise<NetlifySite> {
     });
 
     if (!response.ok) throw new Error(`Netlify API error: ${response.status}`);
-    const site = await response.json();
+    const site = await response.json() as any;
     return { id: site.id, url: site.ssl_url || site.url, name: site.name };
   } catch (error) {
     console.error('Netlify error:', error);
