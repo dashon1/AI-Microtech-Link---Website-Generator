@@ -1,3 +1,84 @@
 {
-  "deployments": []
+  "deployments": [
+    {
+      "id": "cd6b34ae-2872-48ca-814c-7f86a10230b8",
+      "siteName": "ai-microtech-test",
+      "siteUrl": "https://ai-microtech-test-1765777479645.netlify.app",
+      "prompt": "A modern restaurant website with blue color scheme, featuring Italian cuisine, with menu, about us, contact information, and online reservation system",
+      "pageCount": 5,
+      "pages": [
+        "Home",
+        "About",
+        "Services",
+        "Portfolio",
+        "Contact"
+      ],
+      "userId": "test-user",
+      "userEmail": "test@aimicrotech.com",
+      "status": "completed",
+      "createdAt": "2025-12-15T05:44:39.486Z",
+      "netlifyId": "b33eff1b-7b3e-4535-bc2d-c0cd0537e167",
+      "completedAt": "2025-12-15T05:44:40.618Z"
+    },
+    {
+      "id": "b2d40482-a616-46ef-bd37-551c2be973cc",
+      "siteName": "Test Website",
+      "siteUrl": "https://test-website-1765777647814.netlify.app",
+      "prompt": "A modern tech startup website with focus on AI and innovation",
+      "pageCount": 3,
+      "pages": [
+        "Home",
+        "About",
+        "Contact"
+      ],
+      "userId": "test-user",
+      "userEmail": "test@example.com",
+      "status": "completed",
+      "createdAt": "2025-12-15T05:47:27.717Z",
+      "netlifyId": "4bfb7ef4-c0cc-4968-ad72-a3da63264bce",
+      "completedAt": "2025-12-15T05:47:28.764Z"
+    },
+    {
+      "id": "8b92b7f8-db92-4e65-b581-d0f9fb460e67",
+      "siteName": "AI Microtech Test",
+      "siteUrl": "https://ai-microtech-test-1765777674310.netlify.app",
+      "prompt": "A professional AI technology company showcasing innovation",
+      "pageCount": 5,
+      "pages": [
+        "Home",
+        "About",
+        "Services",
+        "Portfolio",
+        "Contact"
+      ],
+      "userId": "test-user-2",
+      "userEmail": "test2@example.com",
+      "status": "completed",
+      "createdAt": "2025-12-15T05:47:54.222Z",
+      "netlifyId": "921c99bc-4860-43dd-a5a9-5ef0951c393d",
+      "completedAt": "2025-12-15T05:47:55.234Z"
+    },
+    {
+      "id": "fe0d7dfb-cad3-4bd2-b45e-30ebbc7f0647",
+      "siteName": "Custom Pages Test",
+      "siteUrl": "https://custom-pages-test-1765777687248.netlify.app",
+      "prompt": "A modern portfolio website for a creative agency",
+      "pageCount": 7,
+      "pages": [
+        "Home",
+        "About",
+        "Services",
+        "Portfolio",
+        "Team",
+        "Blog",
+        "Contact"
+      ],
+      "userId": "test-user-3",
+      "userEmail": "test3@example.com",
+      "status": "completed",
+      "createdAt": "2025-12-15T05:48:07.158Z",
+      "netlifyId": "1795c24d-8932-4aef-a3e7-7a31da9ae04a",
+      "completedAt": "2025-12-15T05:48:08.227Z"
+    }
+  ]
 }

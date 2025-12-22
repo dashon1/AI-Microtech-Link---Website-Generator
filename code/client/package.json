@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "netlify-identity-widget": "^1.9.2",
-    "pnpm-store": "link:/tmp/pnpm-store",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
