@@ -54,7 +54,11 @@ async function apiCall(endpoint: string, options: RequestInit = {}) {
     };
     return fetch(url, { ...options, headers });
   } else {
-    return fetch(`/api${endpoint === '' ? '/deployments' : endpoint.replace('/status/', '/deploy/').replace('/health', '/health')}`, options);
+    const apiUrl = endpoint === '' ? '/api/deployments' : 
+                   endpoint === '/health' ? 'http://localhost:5000/api/health' :
+                   endpoint === '/status/' ? 'http://localhost:5000/api/deploy/' + endpoint.replace('/status/', '') + '/status' :
+                   'http://localhost:5000/api/deploy';
+    return fetch(apiUrl, options);
   }
 }
 

@@ -95,6 +95,22 @@
       "createdAt": "2025-12-22T07:25:31.701Z",
       "netlifyId": "2baa13a1-38e7-46fc-b8c9-afba3bf0d836",
       "completedAt": "2025-12-22T07:25:32.856Z"
+    },
+    {
+      "id": "057734cb-285c-457e-ab0b-f22fa3d76c99",
+      "siteName": "Fixed Error Test",
+      "siteUrl": "https://fixed-error-test-1766467947633.netlify.app",
+      "prompt": "A simple test website to verify the error is resolved",
+      "pageCount": 1,
+      "pages": [
+        "Home"
+      ],
+      "userId": "fixed-test-user",
+      "userEmail": "fixed@example.com",
+      "status": "completed",
+      "createdAt": "2025-12-23T05:32:27.482Z",
+      "netlifyId": "5377d132-4890-4ed9-8e2f-e56b73fb3da2",
+      "completedAt": "2025-12-23T05:32:28.645Z"
     }
   ]
 }
